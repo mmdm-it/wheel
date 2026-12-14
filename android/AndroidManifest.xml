@@ -3,9 +3,7 @@
      includes the internet: the page is served from the package itself, so
      the app cannot reach a network and has nothing to collect. -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.bibliacatholica.app"
-    android:versionCode="1"
-    android:versionName="1.0">
+    package="com.bibliacatholica.app">
 
     <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="35" />
 
