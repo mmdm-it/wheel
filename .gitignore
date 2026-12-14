@@ -38,3 +38,6 @@ data/
 # a token in a committed file is published. Never track this file.
 .claude/settings.local.json
 .claude/canary/
+
+# the Android app's staged cargo and build products (O-347)
+android/build/
