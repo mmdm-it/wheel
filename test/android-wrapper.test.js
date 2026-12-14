@@ -33,3 +33,9 @@ test('the page is answered from the package and from nowhere else', () => {
   assert.match(java, /setAllowFileAccess\(false\)/);
   assert.doesNotMatch(java, /addJavascriptInterface/, 'the page is given no handle on the phone');
 });
+
+test('no door of the mirror is sent the wrapper or its staged cargo', () => {
+  const sh = read('scripts/mirror-room.sh');
+  const ex = sh.slice(sh.indexOf('EX=('), sh.indexOf('\n)', sh.indexOf('EX=(')));
+  assert.match(ex, /--exclude='android\/'/);
+});
