@@ -120,6 +120,7 @@ sync_deployment() {
         --exclude='.git' \
         --exclude='.gitignore' \
         --exclude='node_modules' \
+        --exclude='android/' \
         --exclude='.DS_Store' \
         --exclude='*.swp' \
         --exclude='*.log' \

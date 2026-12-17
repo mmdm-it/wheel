@@ -100,6 +100,7 @@ EX=(
   --exclude='CHANGELOG.md' --exclude='README.md' --exclude='scripts/.scratch/'
   --exclude='data/' --filter='P data/'
   --exclude='crops'   # a workspace symlink, not the app's
+  --exclude='android/'   # the Android wrapper's source and its staged cargo (O-347): never a door's
 )
 
 if [[ ! -f dist/app.js || dist/app.js -ot src/main.js ]]; then
